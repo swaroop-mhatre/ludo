@@ -1,0 +1,2 @@
+# ludo
+nothing for play
